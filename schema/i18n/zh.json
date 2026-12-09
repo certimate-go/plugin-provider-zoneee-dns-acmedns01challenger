@@ -1,0 +1,8 @@
+{
+  "plugin.zoneee-dns.name": "Zone.ee",
+  "plugin.zoneee-dns.description": "通过 Zone.ee 完成 ACME DNS-01 验证。",
+  "plugin.zoneee-dns.access.apiUser": "API 用户",
+  "plugin.zoneee-dns.access.apiKey": "API 密钥",
+  "plugin.zoneee-dns.config.endpoint": "端点",
+  "plugin.zoneee-dns.config.httpTimeout": "HTTP 超时"
+}

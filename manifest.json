@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "zoneee-dns",
+  "access_provider_type": "zoneee-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "zoneee-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.zoneee-dns.name",
+  "description": "ACME DNS-01 via Zone.ee."
+}

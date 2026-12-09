@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "zoneee-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiUser",
+        "valueType": "text",
+        "labelKey": "plugin.zoneee-dns.access.apiUser",
+        "required": true
+      },
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.zoneee-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

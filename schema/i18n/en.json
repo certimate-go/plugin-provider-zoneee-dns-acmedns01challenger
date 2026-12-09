@@ -1,0 +1,8 @@
+{
+  "plugin.zoneee-dns.name": "Zone.ee",
+  "plugin.zoneee-dns.description": "ACME DNS-01 via Zone.ee.",
+  "plugin.zoneee-dns.access.apiUser": "API user",
+  "plugin.zoneee-dns.access.apiKey": "API key",
+  "plugin.zoneee-dns.config.endpoint": "API endpoint URL",
+  "plugin.zoneee-dns.config.httpTimeout": "API request timeout in seconds"
+}
